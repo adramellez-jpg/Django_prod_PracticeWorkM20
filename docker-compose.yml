@@ -1,0 +1,11 @@
+services:
+  app:
+    build:
+      context: ./mysite
+      dockerfile: Dockerfile
+    container_name: django-app
+    restart: always
+    environment:
+      - DJANGO_DEBUG=1
+    ports:
+      - "8000:8000"
